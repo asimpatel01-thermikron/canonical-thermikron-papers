@@ -694,8 +694,8 @@ The permanent open-access origination reference is: Patel, A. (2026). The Thermo
 
 ## Also Available At
 
-- [Canonical Thermodivergence Paper](https://github.com/asimpatel/canonical-thermodivergence-paper)
-- [Canonical Biothermal Microconditioning BTMS Paper](https://github.com/asimpatel/canonical-biothermal-microconditioning-btms-paper)
+- [Canonical Thermodivergence Paper](https://github.com/asimpatel01-thermikron/canonical-thermodivergence-paper)
+- [Canonical Biothermal Microconditioning BTMS Paper](https://github.com/asimpatel01-thermikron/canonical-biothermal-microconditioning-btms-paper)
 
 
 ---
